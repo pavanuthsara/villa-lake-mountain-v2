@@ -82,43 +82,55 @@ const UpperVilla = () => {
   ];
 
   const images = [
-    {
-      url: "/src/assets/villaPages/upperVillaImages/upper_villa_outside.webp",
-      alt: "Upper villa exterior view"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_balcony.webp",
-      alt: "Villa balcony with lake view"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigners.webp",
-      alt: "Villa balcony with guests enjoying the view"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigner_3.webp",
-      alt: "Villa balcony relaxation area"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_inside_bed.webp",
-      alt: "Villa bedroom interior"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_2.webp",
-      alt: "Villa balcony seating area"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/touriest_girl_balcony.webp",
-      alt: "Guest enjoying the balcony view"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/four_foreigners.webp",
-      alt: "Guests enjoying their stay"
-    },
-    {
-      url: "/src/assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigner_2.webp",
-      alt: "Balcony dining area with guests"
-    }
-  ];
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -3.webp",
+    alt: "Villa balcony with lake view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -72.webp",
+    alt: "Villa balcony with guests enjoying the view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -77.webp",
+    alt: "Villa balcony relaxation area"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -83.webp",
+    alt: "Villa bedroom interior"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -90.webp",
+    alt: "Villa balcony seating area"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -95.webp",
+    alt: "Guest enjoying the balcony view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -98.webp",
+    alt: "Guests enjoying their stay"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -106.webp",
+    alt: "Balcony dining area with guests"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -108.webp",
+    alt: "Upper villa view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -114.webp",
+    alt: "Upper villa view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -120.webp",
+    alt: "Upper villa view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -127.webp",
+    alt: "Upper villa view"
+  }
+];
 
   const handleBookNow = () => {
     const message = 'Hello, I would like to book the Upper Villa.';
