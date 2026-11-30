@@ -7,16 +7,6 @@ import Footer from '../../../components/Footer';
 
 import { MessageCircle } from 'lucide-react';
 
-// Import images
-// import entireVilla from '../../../assets/villaPages/entireVillaImages/entireVilla.webp';
-// import lobby from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_lobby.webp';
-// import inside from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_inside.webp';
-// import outdoorGirl from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_outdoor_girl.webp';
-// import balcony from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony.webp';
-// import balconyForeigners from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigners.webp';
-// import insideBed from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_inside_bed.webp';
-// import fourForeigners from '../../../assets/villaPages/upperVillaImages/four_foreigners.webp';
-
 // Entire Villa Main Component - Mobile Responsive
 const EntireVilla = () => {
   const descriptions = [
@@ -97,39 +87,55 @@ const EntireVilla = () => {
   ];
 
   const images = [
-    // {
-    //   url: entireVilla,
-    //   alt: "Entire villa exterior view"
-    // },
-    // {
-    //   url: balcony,
-    //   alt: "Villa balcony with lake view"
-    // },
-    // {
-    //   url: inside,
-    //   alt: "Interior view of the villa"
-    // },
-    // {
-    //   url: balconyForeigners,
-    //   alt: "Villa balcony with guests enjoying the view"
-    // },
-    // {
-    //   url: insideBed,
-    //   alt: "Villa bedroom interior"
-    // },
-    // {
-    //   url: outdoorGirl,
-    //   alt: "Guest enjoying the outdoor space"
-    // },
-    // {
-    //   url: lobby,
-    //   alt: "Villa lobby area"
-    // },
-    // {
-    //   url: fourForeigners,
-    //   alt: "Guests enjoying their villa stay"
-    // }
-  ];
+  {
+    url: "/src/assets/villaPages/entireVillaImages/MN0_5028.webp", 
+    alt: "Couple enjoying the lake house"
+  },
+  {
+    url: "/src/assets/villaPages/entireVillaImages/MN0_5094.webp",
+    alt: "Interior view of the lake house"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4742 2.webp",
+    alt: "Interior with Buddhist statue decoration"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4772.webp",
+    alt: "Lake house lobby area"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -72.webp",
+    alt: "Outdoor area of the lake house"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4838.webp",
+    alt: "Guest enjoying the outdoor space"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4883.webp",
+    alt: "Working space in outdoor area"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4985.webp",
+    alt: "Ground villa view"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4994.webp",
+    alt: "Ground villa view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -127.webp",
+    alt: "Ground villa view"
+  },
+  {
+    url: "/src/assets/villaPages/groundVillaImages/MN0_5136.webp",
+    alt: "Ground villa view"
+  },
+  {
+    url: "/src/assets/villaPages/upperVillaImages/Villa Lake Mountain -95.webp",
+    alt: "Ground villa view"
+  }
+];
 
   const handleBookNow = () => {
     const message = 'Hello, I would like to book the Entire Villa.';
