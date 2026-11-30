@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import DroneView from "../assets/heroImages/villaLakeMountainDroneView.webp";
 import Hero2 from "../assets/heroImages/VillaLakeMountainTouristFamily.webp";
 import Hero3 from "../assets/heroImages/villaLakeMountainGroundGirl.webp";
+import Hero4 from "../assets/heroImages/villaLakeMountainBedRoom.webp";
 
 const Hero = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -26,7 +27,7 @@ const Hero = () => {
     },
     {
       id: 4,
-      image: Hero3,
+      image: Hero4,
       alt: "Lakeside retreat view 3",
     },
   ];
@@ -45,7 +46,7 @@ const Hero = () => {
   };
 
   return (
-    <section id='home' className="relative h-screen w-full overflow-hidden">
+    <section id="home" className="relative h-screen w-full overflow-hidden">
       {/* Background Images */}
       <div className="absolute inset-0">
         {slides.map((slide, index) => (
@@ -79,7 +80,7 @@ const Hero = () => {
           </p>
 
           <button className="bg-orange-400 hover:bg-orange-500 text-white px-8 py-3 rounded-lg text-lg font-semibold transition-colors duration-300 transform hover:scale-105">
-            About Us
+            Our Villas
           </button>
         </div>
       </div>

@@ -48,14 +48,6 @@ const GroundVilla = () => {
         "Refrigerator, dishes and silverware",
         "Dining table for relaxed meals"
       ]
-    },
-    {
-      title: "Outdoor Living",
-      items: [
-        "Private backyard with patio and hammock",
-        "BBQ grill for evening cookouts",
-        "Free parking on premises"
-      ]
     }
   ];
 
