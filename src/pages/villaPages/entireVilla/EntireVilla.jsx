@@ -20,43 +20,49 @@ import fourForeigners from '../../../assets/villaPages/upperVillaImages/four_for
 // Entire Villa Main Component - Mobile Responsive
 const EntireVilla = () => {
   const descriptions = [
-    "Enjoy a private group getaway with a full villa booking (upper and ground units combined) for up to ten guests.",
-    "You'll get total privacy, tranquil nature views and a calm atmosphere away from the crowds."
+    "Take it easy at this unique, tranquil hilltop escape in Weligama. This peaceful lake-view villa by Artios combines both the Upper and Ground units into a single private booking for up to 10 guests—surrounded by lush coconut and cinnamon plantations.",
+    "Close enough to the beach yet secluded from the crowds, it's ideal for families, group stays, and workations—just a 5–7 minute drive to Weligama Beach (4 km to Kai Beach Club, 6 km to Secret Pearl Bar)."
   ];
 
   const experiencePoints = [
     {
-      title: "A Whole Villa to Yourselves",
+      title: "Upper Villa (Sleeps 7)",
       items: [
-        "Both upper and ground units combined",
-        "Sleeps up to ten guests comfortably",
-        "Total privacy away from the crowds"
+        "3 air-conditioned double bedrooms (sleeps 6) & 1 non-AC single bedroom with ceiling fan",
+        "2 attached bathrooms & 1 shared common bathroom",
+        "Private balconies overlooking the lake and fully equipped kitchen"
       ]
     },
     {
-      title: "Expansive Living Spaces",
+      title: "Ground Villa (Sleeps 3)",
       items: [
-        "Multiple private bedrooms and living rooms",
-        "Two fully equipped kitchens with dining areas",
-        "Lake views from private balconies"
+        "1 air-conditioned double bedroom (sleeps 2) & 1 air-conditioned single bedroom (sleeps 1)",
+        "1 shared common bathroom",
+        "Second fully equipped kitchen and private ground-floor living space"
       ]
     },
     {
-      title: "Comfort & Convenience",
+      title: "Private Grounds, Lake & Forest Access",
       items: [
-        "Air conditioning with ceiling fans",
-        "Hot water supply with mosquito nets",
-        "Washing machine and essentials for longer stays"
+        "Full access to the entire property, large private garden, and sit-out spaces",
+        "Direct lake access plus walking access to the natural forest area behind the garden",
+        "BBQ grill, hammock, washing machine, and free parking on premises"
       ]
     },
     {
-      title: "Outdoor & Leisure",
+      title: "Experiences (On Request · Extra Cost)",
       items: [
-        "Private lakeside garden and backyard",
-        "BBQ grill, patio and hammock",
-        "Free parking on premises"
+        "Private chef & lake boat experiences",
+        "Scooter rental, car rental & airport transfers",
+        "Guided cycling tours around Weligama"
       ]
     }
+  ];
+
+  const stayNotes = [
+    "Full villa booking grants exclusive access to both Upper and Ground units (up to 10 guests total).",
+    "Air conditioning is available in all main bedrooms; one upper single bedroom has a ceiling fan (non-AC).",
+    "An on-site caretaker is available from morning to night to assist during your stay."
   ];
 
   const amenities = [
@@ -139,9 +145,13 @@ const EntireVilla = () => {
       {/* Header: two-column layout */}
       <div className="bg-white py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-gray-900 mb-4 sm:mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-gray-900 mb-2 leading-tight">
             Entire Villa
           </h1>
+          <p className="text-sm sm:text-base text-[#608578] font-medium mb-4 sm:mb-6">
+            Private Hilltop Retreat in Weligama · Upper &amp; Ground Units Combined (Up to 10 Guests)
+          </p>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 mt-6">
             {/* Left: key points */}
             <div className="space-y-8">
@@ -165,7 +175,7 @@ const EntireVilla = () => {
               ))}
             </div>
 
-            {/* Right: description + book now */}
+            {/* Right: description + book now + guest notes */}
             <div className="md:border-l md:border-gray-200 md:pl-14">
               <h2 className="text-2xl sm:text-3xl font-serif text-gray-900 mb-4">
                 About your stay
@@ -177,14 +187,30 @@ const EntireVilla = () => {
                   </p>
                 ))}
               </div>
+
               <button
                 onClick={handleBookNow}
-                className="mt-6 sm:mt-8 inline-flex items-center gap-2 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg"
+                className="mt-6 sm:mt-8 inline-flex items-center gap-2 hover:opacity-90 text-white font-semibold px-6 py-3 rounded-lg transition-opacity duration-200 shadow-md hover:shadow-lg"
                 style={{ backgroundColor: "#608578ff" }}
               >
                 <MessageCircle size={20} />
                 <span>Book Now</span>
               </button>
+
+              {/* Guest Access & Good to Know */}
+              <div className="mt-8 p-5 rounded-xl bg-[#608578]/5 border border-[#608578]/20">
+                <h3 className="text-base font-semibold text-gray-900 mb-2.5">
+                  Guest Access &amp; Good to Know
+                </h3>
+                <ul className="space-y-2">
+                  {stayNotes.map((note, idx) => (
+                    <li key={idx} className="flex items-start gap-2 text-gray-600 text-sm leading-relaxed">
+                      <span className="text-[#608578] font-bold">•</span>
+                      <span>{note}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </div>

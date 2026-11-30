@@ -1,8 +1,8 @@
 import { useNavigate } from "react-router-dom";
 import VillaCard from "./reusable/VillaCard";
 
-import LakeHouse from "../assets/villaPages/groundVillaImages/groundvillathumbnail.webp";
-import TreeHouse from "../assets/villaPages/upperVillaImages/upper_villa_outside.webp";
+import LakeHouse from "../assets/villaPages/groundVillaImages/groundvillathumbnail1.webp";
+import TreeHouse from "../assets/villaPages/upperVillaImages/upper_villa_thumbnail.webp";
 import EntireVilla from "../assets/villaPages/entireVillaImages/entireVilla.webp";
 
 const VillaSection = () => {
@@ -10,16 +10,6 @@ const VillaSection = () => {
   const villas = [
     {
       id: 1,
-      image: LakeHouse,
-      villaName: "Ground Villa",
-      description: [
-        "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary.",
-      ],
-      altText: "Lake House with wooden deck and tropical garden",
-      route: "/villa/ground",
-    },
-    {
-      id: 2,
       image: TreeHouse,
       villaName: "Upper Villa",
       description: [
@@ -27,6 +17,16 @@ const VillaSection = () => {
       ],
       altText: "Mountain villa with panoramic views",
       route: "/villa/upper",
+    },
+    {
+      id: 2,
+      image: LakeHouse,
+      villaName: "Ground Villa",
+      description: [
+        "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary.",
+      ],
+      altText: "Lake House with wooden deck and tropical garden",
+      route: "/villa/ground",
     },
     {
       id: 3,
