@@ -8,14 +8,14 @@ import Footer from '../../../components/Footer';
 import { MessageCircle } from 'lucide-react';
 
 // Import images
-import entireVilla from '../../../assets/villaPages/entireVillaImages/entireVilla.webp';
-import lobby from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_lobby.webp';
-import inside from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_inside.webp';
-import outdoorGirl from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_outdoor_girl.webp';
-import balcony from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony.webp';
-import balconyForeigners from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigners.webp';
-import insideBed from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_inside_bed.webp';
-import fourForeigners from '../../../assets/villaPages/upperVillaImages/four_foreigners.webp';
+// import entireVilla from '../../../assets/villaPages/entireVillaImages/entireVilla.webp';
+// import lobby from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_lobby.webp';
+// import inside from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_inside.webp';
+// import outdoorGirl from '../../../assets/villaPages/groundVillaImages/villa_lake_mountain_outdoor_girl.webp';
+// import balcony from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony.webp';
+// import balconyForeigners from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_balcony_with_foreigners.webp';
+// import insideBed from '../../../assets/villaPages/upperVillaImages/villa_lake_mountain_inside_bed.webp';
+// import fourForeigners from '../../../assets/villaPages/upperVillaImages/four_foreigners.webp';
 
 // Entire Villa Main Component - Mobile Responsive
 const EntireVilla = () => {
@@ -97,38 +97,38 @@ const EntireVilla = () => {
   ];
 
   const images = [
-    {
-      url: entireVilla,
-      alt: "Entire villa exterior view"
-    },
-    {
-      url: balcony,
-      alt: "Villa balcony with lake view"
-    },
-    {
-      url: inside,
-      alt: "Interior view of the villa"
-    },
-    {
-      url: balconyForeigners,
-      alt: "Villa balcony with guests enjoying the view"
-    },
-    {
-      url: insideBed,
-      alt: "Villa bedroom interior"
-    },
-    {
-      url: outdoorGirl,
-      alt: "Guest enjoying the outdoor space"
-    },
-    {
-      url: lobby,
-      alt: "Villa lobby area"
-    },
-    {
-      url: fourForeigners,
-      alt: "Guests enjoying their villa stay"
-    }
+    // {
+    //   url: entireVilla,
+    //   alt: "Entire villa exterior view"
+    // },
+    // {
+    //   url: balcony,
+    //   alt: "Villa balcony with lake view"
+    // },
+    // {
+    //   url: inside,
+    //   alt: "Interior view of the villa"
+    // },
+    // {
+    //   url: balconyForeigners,
+    //   alt: "Villa balcony with guests enjoying the view"
+    // },
+    // {
+    //   url: insideBed,
+    //   alt: "Villa bedroom interior"
+    // },
+    // {
+    //   url: outdoorGirl,
+    //   alt: "Guest enjoying the outdoor space"
+    // },
+    // {
+    //   url: lobby,
+    //   alt: "Villa lobby area"
+    // },
+    // {
+    //   url: fourForeigners,
+    //   alt: "Guests enjoying their villa stay"
+    // }
   ];
 
   const handleBookNow = () => {
