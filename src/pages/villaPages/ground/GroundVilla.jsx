@@ -20,35 +20,41 @@ import outdoorGirlWorking from '../../../assets/villaPages/groundVillaImages/vil
 // Lake House Main Component
 const GroundVilla = () => {
   const descriptions = [
-    "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests.",
-    "Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary."
+    "Make some memories at this unique, family-friendly lakeside retreat in Weligama. Enjoy a peaceful stay at our fully furnished Lake Mountain Villa, featuring stunning lake views and a private ground-floor entrance.",
+    "Ideal for families, couples, or long stays, the villa offers complete privacy with 2 comfortable bedrooms (one double, one single), 1 shared bathroom, a cozy living area with a sofa, dining space, sun beds overlooking the water, a BBQ setup, and private parking."
   ];
 
   const experiencePoints = [
     {
       title: "Your Private Lakeside Retreat",
       items: [
-        "Direct lake access from your doorstep",
-        "A secluded garden wrapped in tropical greenery",
-        "An intimate setting designed for three guests"
+        "Ground-floor villa with a private entrance for complete privacy",
+        "Sun beds and outdoor seating overlooking the lake",
+        "Private parking on the premises"
       ]
     },
     {
-      title: "Comfort & Convenience",
+      title: "Bedrooms & Living Space",
       items: [
-        "Air conditioning with ceiling fans",
-        "Hot water supply and mosquito nets",
+        "2 bedrooms (1 double bed, 1 single bed) with 1 shared common bathroom",
+        "Cozy living area with a sofa, AC, ceiling fans, and hot water",
         "Fast wifi with a dedicated desk space"
       ]
     },
     {
-      title: "Kitchen & Dining",
+      title: "Kitchen, Dining & BBQ",
       items: [
-        "Fully equipped kitchen with cooking basics",
-        "Refrigerator, dishes and silverware",
-        "Dining table for relaxed meals"
+        "Fully equipped private kitchen with cooking basics and refrigerator",
+        "Dedicated indoor dining area for relaxed meals",
+        "Private outdoor BBQ setup"
       ]
     }
+  ];
+
+  const stayNotes = [
+    "Housekeeping is provided daily.",
+    "Linen and towel changes are included every two days (daily changes available upon request for an additional charge).",
+    "While there is no 24-hour caretaker on the property, our team is always available to assist you whenever required."
   ];
 
   const amenities = [
@@ -127,9 +133,13 @@ const GroundVilla = () => {
       {/* Header: two-column layout */}
       <div className="bg-white py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-gray-900 mb-4 sm:mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-gray-900 mb-2 leading-tight">
             Ground Villa
           </h1>
+          <p className="text-sm sm:text-base text-[#608578] font-medium mb-4 sm:mb-6">
+            Lake View Villa in Weligama · Private Kitchen &amp; Peaceful Stay
+          </p>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 mt-6">
             {/* Left: key points */}
             <div className="space-y-8">
@@ -153,7 +163,7 @@ const GroundVilla = () => {
               ))}
             </div>
 
-            {/* Right: description + book now */}
+            {/* Right: description + book now + housekeeping notes */}
             <div className="md:border-l md:border-gray-200 md:pl-14">
               <h2 className="text-2xl sm:text-3xl font-serif text-gray-900 mb-4">
                 About your stay
@@ -165,14 +175,30 @@ const GroundVilla = () => {
                   </p>
                 ))}
               </div>
+
               <button
                 onClick={handleBookNow}
-                className="mt-6 sm:mt-8 inline-flex items-center gap-2 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg"
+                className="mt-6 sm:mt-8 inline-flex items-center gap-2 hover:opacity-90 text-white font-semibold px-6 py-3 rounded-lg transition-opacity duration-200 shadow-md hover:shadow-lg"
                 style={{ backgroundColor: "#608578ff" }}
               >
                 <MessageCircle size={20} />
                 <span>Book Now</span>
               </button>
+
+              {/* Housekeeping & Guest Notes */}
+              <div className="mt-8 p-5 rounded-xl bg-[#608578]/5 border border-[#608578]/20">
+                <h3 className="text-base font-semibold text-gray-900 mb-2.5">
+                  Housekeeping &amp; Good to Know
+                </h3>
+                <ul className="space-y-2">
+                  {stayNotes.map((note, idx) => (
+                    <li key={idx} className="flex items-start gap-2 text-gray-600 text-sm leading-relaxed">
+                      <span className="text-[#608578] font-bold">•</span>
+                      <span>{note}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </div>

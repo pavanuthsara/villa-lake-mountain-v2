@@ -5,10 +5,10 @@ const ReviewsSection = () => {
   const reviews = [
     {
       id: 1,
-      name: "Janna Ivanova",
+      name: "Caroline Likoudis",
       rating: 5,
-      timeAgo: "10 months ago",
-      text: "This stylish house is designed in a high-quality, modern, and minimalist style, which is a rare find in this area. We had struggled to find suitable accommodation before, but here we felt comfortable. We stayed on the first floor, while observing the lake from the terrace. The owner is very friendly and helpful.",
+      timeAgo: "2 months ago",
+      text: "It was a lovely peaceful spot with a big yard perfect for our kids to play in, everything was good quality from the furniture to the service. We really loved the outdoor shower and the big balcony that had a table and chairs where we could sit outside and look over the lake to have our dinner. 10/10 recommend!",
     },
     {
       id: 2,
@@ -54,10 +54,10 @@ const ReviewsSection = () => {
     },
     {
       id: 8,
-      name: "Pavel Fomichev",
+      name: "Janna Ivanova",
       rating: 5,
-      timeAgo: "2 years ago",
-      text: "Excellent villa! We rented the second floor with three bedrooms. Panoramic windows, huge balcony with a view of the lake. Very clean, comfortable furniture, and fully equipped kitchen. Ideal for those who want to stay away from the noise.",
+      timeAgo: "10 months ago",
+      text: "This stylish house is designed in a high-quality, modern, and minimalist style, which is a rare find in this area. We had struggled to find suitable accommodation before, but here we felt comfortable. We stayed on the first floor, while observing the lake from the terrace. The owner is very friendly and helpful.",
     },
   ];
 
