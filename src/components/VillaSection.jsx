@@ -1,9 +1,9 @@
 import { useNavigate } from "react-router-dom";
 import VillaCard from "./reusable/VillaCard";
 
-import LakeHouse from '../assets/villaPages/groundVillaImages/villa_lake_mountain_inside.webp';
-import TreeHouse from '../assets/villaPages/upperVillaImages/upper_villa_outside.webp';
-import EntireVilla from '../assets/villaPages/entireVillaImages/entireVilla.webp';
+import LakeHouse from "../assets/villaPages/groundVillaImages/groundvillathumbnail.webp";
+import TreeHouse from "../assets/villaPages/upperVillaImages/upper_villa_outside.webp";
+import EntireVilla from "../assets/villaPages/entireVillaImages/entireVilla.webp";
 
 const VillaSection = () => {
   const navigate = useNavigate();
@@ -13,31 +13,31 @@ const VillaSection = () => {
       image: LakeHouse,
       villaName: "Ground Villa",
       description: [
-        "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary."
+        "Your private lakeside retreat with direct lake access, secluded garden, and intimate setting for three guests. Perfect for couples seeking tranquil mornings by the water and peaceful evenings in your own backyard sanctuary.",
       ],
       altText: "Lake House with wooden deck and tropical garden",
-      route: "/villa/ground"
+      route: "/villa/ground",
     },
     {
       id: 2,
       image: TreeHouse,
       villaName: "Upper Villa",
       description: [
-        "Spacious elevated escape with breath taking lake and horizon views from three private balconies. Accommodates six guests with a dedicated living room - ideal for families and groups wanting spectacular sunsets and endless vistas."
+        "Spacious elevated escape with breath taking lake and horizon views from three private balconies. Accommodates six guests with a dedicated living room - ideal for families and groups wanting spectacular sunsets and endless vistas.",
       ],
       altText: "Mountain villa with panoramic views",
-      route: "/villa/upper"
+      route: "/villa/upper",
     },
     {
       id: 3,
       image: EntireVilla,
       villaName: "Entire Villa",
       description: [
-        "Enjoy a private group getaway with a full villa booking (upper and ground units combined) for up to ten guests. You'll get total privacy, traquil nature views and a calm atmosphere away from the crowds."
+        "Enjoy a private group getaway with a full villa booking (upper and ground units combined) for up to ten guests. You'll get total privacy, traquil nature views and a calm atmosphere away from the crowds.",
       ],
       altText: "Mountain villa with panoramic views",
-      route: "/villa/entire"
-    }
+      route: "/villa/entire",
+    },
   ];
 
   const handleLearnMore = (route) => {
