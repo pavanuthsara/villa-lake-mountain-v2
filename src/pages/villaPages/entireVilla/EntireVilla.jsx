@@ -96,7 +96,7 @@ const EntireVilla = () => {
     alt: "Interior view of the lake house"
   },
   {
-    url: "/src/assets/villaPages/groundVillaImages/MN0_4742 2.webp",
+    url: "/src/assets/villaPages/groundVillaImages/MN0_4719.webp",
     alt: "Interior with Buddhist statue decoration"
   },
   {
