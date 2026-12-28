@@ -6,6 +6,12 @@ Design file (Figma) - https://www.figma.com/design/Ductl4dn4dSqI0TbOJen35/Villa-
 2.  Run `npm install` command in the root folder to install dependencies
 3.  `npm run dev` to start the project
 
+### Where things live
+- **Villa content** (names, guest limits, details, amenities, photos): `src/data/villas.js`. All three villa pages share `src/pages/villaPages/VillaPage.jsx`.
+- **Reviews, services, contact links**: the other files in `src/data`.
+- **Design tokens** (colours, type, spacing, radius, shadows): `tailwind.config.js`. Buttons, links and form fields: `src/index.css`.
+- **Photos**: originals stay in `src/assets`. To add one, list it in `scripts/optimize_images.py`, run `python scripts/optimize_images.py` (needs `pip install pillow`), then use `<Photo name="..." />`.
+
 ### Branch naming convention
 Use following naming convention when creating branches
 

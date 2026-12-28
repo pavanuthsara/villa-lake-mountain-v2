@@ -1,121 +1,50 @@
-import React, { useState, useEffect } from 'react';
-// image imports
-import intro1 from "../assets/introImages/intro1.webp"
-import intro2 from "../assets/introImages/intro2.webp"
-import intro4 from "../assets/introImages/intro4.webp"
+import Photo from "./ui/Photo";
 
-const IntroSection = () => {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const images = [
-    {
-      id: 1,
-      src: intro4,
-      alt: "Relaxing in hammock by the lake",
-      className: ""
-    },
-    {
-      id: 2,
-      src: intro2,
-      alt: "Authentic Sri Lankan villa interior",
-      className: ""
-    },
-    {
-      id: 3,
-      src: intro1,
-      alt: "Modern comfort and local charm",
-      className: ""
-    }
-  ];
-
-  // Auto slideshow for mobile
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % images.length);
-    }, 4000); // Change slide every 4 seconds
-
-    return () => clearInterval(interval);
-  }, [images.length]);
-
-  const goToSlide = (index) => {
-    setCurrentSlide(index);
-  };
-
-  return (
-    <section className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        {/* Header Text */}
-        <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-serif text-gray-900 mb-6">
-            Breathe. Unwind. Belong.
-          </h2>
-          <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            Discover the perfect blend of authentic Sri Lankan hospitality
-            <br />
-            and modern comfort
-          </p>
-        </div>
-
-        {/* Image Grid - Desktop and Tablet */}
-        <div className="hidden md:grid md:grid-cols-3 gap-6 lg:gap-8">
-          {images.map((image) => (
-            <div
-              key={image.id}
-              className="group overflow-hidden bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 rounded-tr-3xl rounded-bl-3xl"
-            >
-              <div className={`aspect-[4/5] overflow-hidden ${image.className}`}>
-                <img
-                  src={image.src}
-                  alt={image.alt}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Mobile Slideshow */}
-        <div className="md:hidden relative">
-          <div className="overflow-hidden rounded-2xl">
-            <div 
-              className="flex transition-transform duration-500 ease-in-out"
-              style={{ transform: `translateX(-${currentSlide * 100}%)` }}
-            >
-              {images.map((image) => (
-                <div
-                  key={image.id}
-                  className="w-full flex-shrink-0"
-                >
-                  <div className="aspect-[4/5] overflow-hidden">
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-          
-          {/* Mobile Navigation Dots */}
-          <div className="flex justify-center space-x-2 mt-6">
-            {images.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => goToSlide(index)}
-                className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
-                  index === currentSlide
-                    ? 'bg-gray-800 scale-125'
-                    : 'bg-gray-400 hover:bg-gray-600'
-                }`}
-                aria-label={`Go to slide ${index + 1}`}
-              />
-            ))}
-          </div>
-        </div>
+const IntroSection = () => (
+  <section className="container-page py-section">
+    <div className="grid gap-x-8 gap-y-6 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-12">
+      <div className="lg:col-span-5 lg:pt-10">
+        <h2 className="text-title">
+          Breathe.
+          <br />
+          Unwind.
+          <br />
+          Belong.
+        </h2>
+        <p className="mt-6 max-w-[42ch] text-lead text-muted">
+          Discover the perfect blend of authentic Sri Lankan hospitality and modern comfort. The house
+          has two floors, each with its own entrance and kitchen, and one garden that runs to the lake.
+        </p>
       </div>
-    </section>
-  );
-};
+      <Photo
+        name="intro-balcony"
+        alt="Guest leaning on the balcony rail with the lake behind her"
+        sizes="(min-width: 1024px) 55vw, 90vw"
+        className="reveal aspect-[4/3] rounded-photo lg:col-span-7"
+      />
+      <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:col-span-12 lg:grid-cols-12 lg:gap-x-12">
+        <Photo
+          name="intro-hammock"
+          alt="Guest resting in a hammock on the garden verandah"
+          sizes="(min-width: 1024px) 25vw, 45vw"
+          className="reveal aspect-[3/4] rounded-photo lg:col-span-3 lg:col-start-2"
+        />
+        <Photo
+          name="ground-family"
+          alt="Couple with their baby at the carved front door"
+          sizes="(min-width: 1024px) 25vw, 45vw"
+          className="reveal aspect-[3/4] rounded-photo lg:col-span-3"
+        />
+        <Photo
+          name="intro-blessing"
+          alt="A Buddhist monk greeting a family's baby at the villa"
+          sizes="(min-width: 1024px) 35vw, 90vw"
+          className="reveal col-span-2 aspect-[4/3] rounded-photo lg:relative lg:col-span-5 lg:aspect-auto"
+          imgClassName="object-[50%_70%] lg:absolute lg:inset-0"
+        />
+      </div>
+    </div>
+  </section>
+);
 
 export default IntroSection;
