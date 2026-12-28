@@ -5,10 +5,10 @@ const upper = {
   slug: "upper",
   route: "/villa/upper",
   name: "Upper Villa",
-  tagline: "Private stay with lake views, for up to 6 guests",
-  maxGuests: 6,
+  tagline: "Private stay with lake views, for up to 7 guests",
+  maxGuests: 7,
   facts: [
-    { label: "Guests", value: "Up to 6" },
+    { label: "Guests", value: "Up to 7" },
     { label: "Bedrooms", value: "4" },
     { label: "Bathrooms", value: "3" },
     { label: "Outside", value: "3 private balconies" },
@@ -20,8 +20,8 @@ const upper = {
       "The elevated floor. Wide lake and horizon views from three private balconies, with a living room of its own. Made for families and groups who want the sunsets.",
   },
   descriptions: [
-    "Welcome to Villa Lake Mountain, a serene retreat nestled between lush tropical greenery, lake, and stunning mountain views in the heart of Weligama. Designed for privacy and comfort, our spacious Upper Villa accommodates up to 6 guests just minutes from Weligama town and the southern coast.",
-    "Ideal for families or groups seeking their own private escape, the villa features exclusive access via a private walkway, lake-facing balconies, a fully equipped kitchen for 6, and tranquil surroundings complete with frequent peacock sightings.",
+    "Welcome to Villa Lake Mountain, a serene retreat nestled between lush tropical greenery, lake, and stunning mountain views in the heart of Weligama. Designed for privacy and comfort, our spacious Upper Villa accommodates up to 7 guests just minutes from Weligama town and the southern coast.",
+    "Ideal for families or groups seeking their own private escape, the villa features exclusive access via a private walkway, lake-facing balconies, a fully equipped kitchen for 7, and tranquil surroundings complete with frequent peacock sightings.",
   ],
   details: [
     {
@@ -43,7 +43,7 @@ const upper = {
     {
       title: "Kitchen and laundry",
       items: [
-        "Private kitchen fully equipped for up to 6 guests",
+        "Private kitchen fully equipped for up to 7 guests",
         "Refrigerator, dining table, dishes, and silverware",
         "Washing machine and hairdryer available",
       ],
@@ -220,7 +220,7 @@ const entire = {
   ],
   details: [
     {
-      title: "Upper Villa (sleeps 6)",
+      title: "Upper Villa (sleeps 7)",
       items: [
         "3 air-conditioned double bedrooms (sleeps 6) & 1 non-AC single bedroom with ceiling fan",
         "2 attached bathrooms & 1 shared common bathroom",
