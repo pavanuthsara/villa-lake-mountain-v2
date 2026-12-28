@@ -220,7 +220,7 @@ const entire = {
   ],
   details: [
     {
-      title: "Upper Villa (sleeps 7)",
+      title: "Upper Villa (sleeps 6)",
       items: [
         "3 air-conditioned double bedrooms (sleeps 6) & 1 non-AC single bedroom with ceiling fan",
         "2 attached bathrooms & 1 shared common bathroom",
