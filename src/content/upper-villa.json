@@ -1,0 +1,90 @@
+{
+  "name": "Upper Villa",
+  "tagline": "Private stay with lake views, for up to 7 guests",
+  "photos": [
+    "/uploads/upper-bedroom-balcony.webp",
+    "/uploads/upper-garden.webp",
+    "/uploads/upper-hammock.webp",
+    "/uploads/upper-bedroom.webp",
+    "/uploads/upper-verandah-table.webp",
+    "/uploads/upper-bedroom-lake.webp",
+    "/uploads/upper-breakfast.webp",
+    "/uploads/upper-single.webp",
+    "/uploads/upper-lounge.webp",
+    "/uploads/upper-kitchen.webp",
+    "/uploads/upper-living.webp",
+    "/uploads/upper-bathroom.webp"
+  ],
+  "maxGuests": 7,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "outside": "3 private balconies",
+  "description": "Welcome to Villa Lake Mountain, a serene retreat nestled between lush tropical greenery, lake, and stunning mountain views in the heart of Weligama. Designed for privacy and comfort, our spacious Upper Villa accommodates up to 7 guests just minutes from Weligama town and the southern coast.\n\nIdeal for families or groups seeking their own private escape, the villa features exclusive access via a private walkway, lake-facing balconies, a fully equipped kitchen for 7, and tranquil surroundings complete with frequent peacock sightings.",
+  "details": [
+    {
+      "title": "Bedrooms and bathrooms",
+      "items": [
+        "3 air-conditioned double bedrooms (2 with attached bathrooms)",
+        "1 non-AC single bedroom with a ceiling fan",
+        "1 common bathroom shared between one double room and the single room"
+      ]
+    },
+    {
+      "title": "Balconies and access",
+      "items": [
+        "Private walkway leading to the upper villa for exclusive access",
+        "Private balconies overlooking the lake and surrounding hills",
+        "Access to the whole property with free parking on premises"
+      ]
+    },
+    {
+      "title": "Kitchen and laundry",
+      "items": [
+        "Private kitchen fully equipped for up to 7 guests",
+        "Refrigerator, dining table, dishes, and silverware",
+        "Washing machine and hairdryer available"
+      ]
+    },
+    {
+      "title": "Nature and island charm",
+      "items": [
+        "Surrounded by lush greenery, fresh air, and frequent peacock sightings",
+        "Peaceful jungle setting minutes from Weligama town and beach",
+        "High-speed Wi-Fi, mosquito nets, safe, and dedicated desk space"
+      ]
+    }
+  ],
+  "amenities": [
+    "Air conditioning",
+    "Wi-Fi",
+    "Lake views",
+    "Mosquito nets",
+    "Bed linens",
+    "Hot water",
+    "Ceiling fan",
+    "Desk space",
+    "BBQ grill",
+    "Refrigerator",
+    "Kitchen and equipment",
+    "Washing machine",
+    "Hair dryer",
+    "Clothing storage",
+    "Dining table",
+    "Dishes and silverware",
+    "Free parking on premises",
+    "Private living room",
+    "Private entrance",
+    "Safe provided",
+    "Long-term stays allowed"
+  ],
+  "notes": [
+    "Fresh bedsheets and toiletries are provided (note: bedsheets are provided rather than heavy blankets).",
+    "Cleaning with fresh linen and towel changes is done every 2 days (daily service available upon request for an additional charge).",
+    "Guests have full privacy and access to the entire property.",
+    "Surrounded by nature and jungle greenery, so occasional harmless insects may pass by."
+  ],
+  "card": {
+    "photo": "/uploads/hero-balcony.webp",
+    "text": "The elevated floor. Wide lake and horizon views from three private balconies, with a living room of its own. Made for families and groups who want the sunsets."
+  }
+}

@@ -1,35 +1,24 @@
-import { Settings } from "lucide-react";
+import MessageScreen from "../components/MessageScreen";
+import { channels } from "../data/site";
+import { useDocumentTitle } from "../lib/useDocumentTitle";
 
 function SiteUnderMaintainance() {
-  const redirectToWhatsapp = () => {
-    window.open("https://wa.me/917709589459", "_blank");
-  };
-
-  const redirectToTelegram = () => {
-    window.open("https://t.me/Villalakemountain", "_blank");
-  };
+  useDocumentTitle("Under maintenance");
 
   return (
-    <>
-      <div className="min-h-screen flex justify-center items-center p-5">
-        <div>
-          <Settings className="animate-spin duration-1000" size={48} />
-          <h1 className="text-2xl md:text-5xl font-semibold">Site Under Maintainance</h1>
-          <p className="text-sm mb-2 md:text-lg">
-            The Villa Lake Mountain by Artios website is currently under maintainance. If
-            you need to contact us please don't hesitate to send a message.
-          </p>
-          <div className="flex space-x-2">
-            <button className="btn btn-outline " onClick={redirectToWhatsapp}>
-              Whatsapp
-            </button>
-            <button className="btn btn-outline" onClick={redirectToTelegram}>
-              Telegram
-            </button>
-          </div>
-        </div>
-      </div>
-    </>
+    <MessageScreen
+      title="We’ll be back shortly"
+      text="The Villa Lake Mountain by Artios website is under maintenance. You can still reach us with a message, for bookings or anything else."
+    >
+      <a href={channels.whatsapp.url} target="_blank" rel="noopener noreferrer" className="btn btn-light">
+        Message on WhatsApp
+      </a>
+      {channels.telegram.url && (
+        <a href={channels.telegram.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost-light">
+          Message on Telegram
+        </a>
+      )}
+    </MessageScreen>
   );
 }
 

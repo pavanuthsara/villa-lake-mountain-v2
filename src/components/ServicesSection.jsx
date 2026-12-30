@@ -1,136 +1,40 @@
-// Import service icons
-import motorcycleIcon from "../assets/serviceIcons/motorcycle.png";
-import carIcon from "../assets/serviceIcons/car.png";
-import bicycleIcon from "../assets/serviceIcons/bicycle.png";
-import cooking from "../assets/serviceIcons/cooking.png";
-import sound from "../assets/serviceIcons/sound-healing.png";
-import cinnamon from "../assets/serviceIcons/cinnamon.png";
+import { ArrowUpRight } from "lucide-react";
+import content from "../content/services.json";
+import { services } from "../data/services";
+import { whatsappUrl } from "../lib/booking";
 
-const ServicesSection = () => {
-  const services = [
-    {
-      id: 1,
-      number: "01",
-      title: "Scooter Rental",
-      description:
-        "Hop on and cruise — your shortcut to discovering hidden beaches, local markets, and scenic coastal roads at your own pace.",
-      icon: motorcycleIcon,
-    },
-    {
-      id: 2,
-      number: "02",
-      title: "Airport Shuttle",
-      description:
-        "Smooth rides to the skies, with comfort built in. We handle your pickup and drop-off so your journey starts stress-free.",
-      icon: carIcon,
-    },
-    {
-      id: 3,
-      number: "03",
-      title: "Cycling Tour",
-      description:
-        "Ride, explore, and feel the heartbeat of the countryside. Guided routes through paddy fields, villages, and lakeside trails.",
-      icon: bicycleIcon,
-    },
-    {
-      id: 4,
-      number: "04",
-      title: "Cooking Class",
-      description:
-        "Discover the secrets of Sri Lankan cuisine in a hands-on culinary session. Prepare authentic local dishes using fresh, aromatic spices and enjoy your homemade feast at the villa.",
-      icon: cooking,
-    },
-    {
-      id: 5,
-      number: "05",
-      title: "Sound Healing",
-      description:
-        "Melt away stress with a serene sound healing session. Immerse yourself in the gentle, restorative vibrations of singing bowls designed to calm the mind and rejuvenate the body.",
-      icon: sound,
-    },
-    {
-      id: 6,
-      number: "06",
-      title: "Art of ceylon cinnamon",
-      description:
-        "Experience the traditional Sri Lankan craft of cinnamon preparation and peeling. Enjoy an engaging, educational behind-the-scenes look at how authentic Ceylon cinnamon is harvested and made.",
-      icon: cinnamon,
-    },
-  ];
-
-  return (
-    <section id="services" className="px-4 sm:px-6 lg:px-8 py-16">
-      <div className="max-w-7xl mx-auto">
-        {/* Section Header */}
-        <div className="text-center mb-16">
-          <p className="text-sm tracking-[0.3em] uppercase text-[#586460] mb-3 font-medium">
-            Explore &amp; Experience
-          </p>
-          <h2 className="text-4xl sm:text-5xl font-serif text-gray-900 mb-4">
-            Our Services
-          </h2>
-          <div className="flex items-center justify-center gap-3 mt-4">
-            <span className="block w-12 h-px bg-[#586460]/30"></span>
-            <span className="block w-2 h-2 rounded-full bg-[#586460]/40"></span>
-            <span className="block w-12 h-px bg-[#586460]/30"></span>
-          </div>
-        </div>
-
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
-          {services.map((service) => (
-            <div
-              key={service.id}
-              className="group relative bg-white rounded-2xl p-8 sm:p-10
-                         border border-gray-100
-                         shadow-sm hover:shadow-xl
-                         hover:-translate-y-2
-                         transition-all duration-300 ease-out
-                         overflow-hidden"
-            >
-              {/* Subtle hover accent — bottom border glow */}
-              <div
-                className="absolute bottom-0 left-0 right-0 h-1 bg-[#586460]
-                           transform scale-x-0 group-hover:scale-x-100
-                           transition-transform duration-500 origin-center"
-              ></div>
-
-              {/* Number Badge */}
-              <span className="inline-block text-xs font-semibold tracking-widest text-[#586460]/40 mb-6">
-                {service.number}
-              </span>
-
-              {/* Styled Icon Container */}
-              <div className="flex justify-center mb-8">
-                <div
-                  className="w-24 h-24 rounded-full bg-[#586460]/[0.12] 
-                             flex items-center justify-center
-                             group-hover:bg-[#586460]/[0.20]
-                             transition-colors duration-300"
-                >
-                  <img
-                    src={service.icon}
-                    alt={service.title}
-                    className="w-14 h-14 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-                  />
-                </div>
-              </div>
-
-              {/* Service Title */}
-              <h3 className="text-2xl font-serif text-gray-900 mb-4 text-center">
-                {service.title}
-              </h3>
-
-              {/* Service Description */}
-              <p className="text-gray-500 leading-relaxed text-center text-[15px]">
-                {service.description}
-              </p>
-            </div>
-          ))}
-        </div>
+const ServicesSection = () => (
+  <section id="services" className="on-dark bg-lagoon py-section text-white">
+    <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.9fr] lg:gap-20">
+      <div className="lg:sticky lg:top-32 lg:self-start">
+        <h2 className="text-title">{content.heading}</h2>
+        <p className="mt-6 max-w-[40ch] text-lead text-foam">
+          {content.text}
+        </p>
+        <a
+          href={whatsappUrl("Hello, I would like to ask about your services.")}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-ghost-light mt-8"
+        >
+          Ask on WhatsApp
+          <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+        </a>
       </div>
-    </section>
-  );
-};
+      <ul className="border-t border-lagoon-line">
+        {services.map(({ title, description, icon: Icon }, index) => (
+          <li
+            key={index}
+            className="grid grid-cols-[2.5rem_1fr] gap-x-4 gap-y-2 border-b border-lagoon-line py-7 sm:grid-cols-[2.5rem_1fr_1.5fr] sm:gap-x-6"
+          >
+            <Icon aria-hidden="true" strokeWidth={1.5} className="mt-0.5 h-6 w-6 text-roof-light" />
+            <h3 className="text-subheading">{title}</h3>
+            <p className="col-start-2 leading-relaxed text-foam sm:col-start-3">{description}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+);
 
 export default ServicesSection;
