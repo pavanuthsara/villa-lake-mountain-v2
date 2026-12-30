@@ -1,0 +1,95 @@
+{
+  "name": "Entire Villa",
+  "tagline": "Upper and Ground together, for up to 10 guests",
+  "photos": [
+    "/uploads/entire-dusk.webp",
+    "/uploads/entire-front.webp",
+    "/uploads/ground-bedroom-windows.webp",
+    "/uploads/upper-bedroom-lake.webp",
+    "/uploads/upper-garden.webp",
+    "/uploads/ground-dining-kitchen.webp",
+    "/uploads/ground-living.webp",
+    "/uploads/ground-courtyard.webp",
+    "/uploads/ground-outdoor-shower.webp",
+    "/uploads/upper-bedroom.webp",
+    "/uploads/ground-kitchen.webp",
+    "/uploads/ground-bathroom.webp"
+  ],
+  "maxGuests": 10,
+  "bedrooms": 6,
+  "bathrooms": 4,
+  "outside": "The whole property",
+  "description": "Take it easy at this unique, tranquil hilltop escape in Weligama. This peaceful lake-view villa by Artios combines both the Upper and Ground units into a single private booking for up to 10 guests, surrounded by lush coconut and cinnamon plantations.\n\nClose enough to the beach yet secluded from the crowds, it's ideal for families, group stays, and workations, just a 5–7 minute drive to Weligama Beach (4 km to Kai Beach Club, 6 km to Secret Pearl Bar).",
+  "details": [
+    {
+      "title": "Upper Villa (sleeps 7)",
+      "items": [
+        "3 air-conditioned double bedrooms (sleeps 6) & 1 non-AC single bedroom with ceiling fan",
+        "2 attached bathrooms & 1 shared common bathroom",
+        "Private balconies overlooking the lake and fully equipped kitchen"
+      ]
+    },
+    {
+      "title": "Ground Villa (sleeps 3)",
+      "items": [
+        "1 air-conditioned double bedroom (sleeps 2) & 1 air-conditioned single bedroom (sleeps 1)",
+        "1 shared common bathroom",
+        "Second fully equipped kitchen and private ground-floor living space"
+      ]
+    },
+    {
+      "title": "Private grounds, lake and forest",
+      "items": [
+        "Full access to the entire property, large private garden, and sit-out spaces",
+        "Direct lake access plus walking access to the natural forest area behind the garden",
+        "BBQ grill, hammock, washing machine, and free parking on premises"
+      ]
+    },
+    {
+      "title": "Experiences, on request at extra cost",
+      "items": [
+        "Private chef & lake boat experiences",
+        "Scooter rental, car rental & airport transfers",
+        "Guided cycling tours around Weligama"
+      ]
+    }
+  ],
+  "amenities": [
+    "Air conditioning",
+    "Wi-Fi",
+    "Lake access",
+    "Lake views",
+    "Bed linens",
+    "Hot water",
+    "Ceiling fan",
+    "Desk space",
+    "BBQ grill",
+    "Refrigerator",
+    "Kitchen and equipment",
+    "Clothing storage",
+    "Dining table",
+    "Dishes and silverware",
+    "Free parking on premises",
+    "Private living room",
+    "Private entrance",
+    "Safe provided",
+    "Mosquito nets",
+    "Private garden",
+    "Private backyard",
+    "Patio",
+    "Hammock",
+    "Cooking basics",
+    "Essentials",
+    "Washing machine",
+    "Long-term stays allowed"
+  ],
+  "notes": [
+    "Full villa booking grants exclusive access to both Upper and Ground units (up to 10 guests total).",
+    "Air conditioning is available in all main bedrooms; one upper single bedroom has a ceiling fan (non-AC).",
+    "An on-site caretaker is available from morning to night to assist during your stay."
+  ],
+  "card": {
+    "photo": "/uploads/entire-dusk.webp",
+    "text": "Both floors in a single booking. Two kitchens, the garden and the lake access are yours alone, away from the crowds."
+  }
+}

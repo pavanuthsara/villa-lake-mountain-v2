@@ -28,7 +28,7 @@ const VillaLinks = () =>
         `group flex items-center gap-4 rounded-control p-2 transition-colors hover:bg-mist ${isActive ? "bg-mist" : ""}`
       }
     >
-      <Photo name={villa.card.photo} alt="" sizes="80px" className="h-14 w-20 shrink-0 rounded-[6px]" />
+      <Photo src={villa.card.photo} alt="" sizes="80px" className="h-14 w-20 shrink-0 rounded-[6px]" />
       <span>
         <span className="block font-semibold">{villa.name}</span>
         <span className="block text-sm text-muted">{villa.facts[0].value} guests</span>

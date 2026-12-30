@@ -41,10 +41,10 @@ const Lightbox = ({ photos, startIndex, onClose }) => {
         </button>
       </div>
       <ul ref={trackRef} className="no-scrollbar relative flex min-h-0 grow snap-x snap-mandatory overflow-x-auto">
-        {photos.map((photo) => (
-          <li key={photo.name} className="flex h-full w-full shrink-0 snap-center items-center justify-center px-gutter">
+        {photos.map((photo, photoIndex) => (
+          <li key={photoIndex} className="flex h-full w-full shrink-0 snap-center items-center justify-center px-gutter">
             <Photo
-              name={photo.name}
+              src={photo.src}
               alt={photo.alt}
               sizes="100vw"
               className="max-h-full rounded-photo"
@@ -82,14 +82,14 @@ const VillaGallery = ({ photos }) => {
       <div className="grid grid-cols-2 gap-2 md:grid-cols-4 md:gap-3">
         {photos.slice(0, 5).map((photo, index) => (
           <button
-            key={photo.name}
+            key={index}
             type="button"
             onClick={() => setOpenAt(index)}
             aria-label={`Open photo: ${photo.alt}`}
             className={`group relative overflow-hidden rounded-photo ${tileClass(index)}`}
           >
             <Photo
-              name={photo.name}
+              src={photo.src}
               alt=""
               eager={index === 0}
               sizes={index === 0 ? "(min-width: 768px) 50vw, 90vw" : "(min-width: 768px) 25vw, 45vw"}

@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "heading": "Your private lakeside retreat in Weligama",
+    "text": "A home away from home among the palms, with the lake at the end of the garden. Take one floor, or the whole house.",
+    "photos": [
+      "/uploads/hero-balcony.webp",
+      "/uploads/hero-terrace.webp",
+      "/uploads/hero-lakeside.webp",
+      "/uploads/hero-bedroom.webp"
+    ]
+  },
+  "intro": {
+    "heading": "Breathe.\nUnwind.\nBelong.",
+    "text": "Discover the perfect blend of authentic Sri Lankan hospitality and modern comfort. The house has two floors, each with its own entrance and kitchen, and one garden that runs to the lake.",
+    "mainPhoto": "/uploads/intro-balcony.webp",
+    "leftPhoto": "/uploads/intro-hammock.webp",
+    "middlePhoto": "/uploads/ground-family.webp",
+    "rightPhoto": "/uploads/intro-blessing.webp"
+  },
+  "villas": {
+    "heading": "One house, three ways to stay",
+    "text": "Book the floor that fits your group, or take both and have the garden and the lake to yourselves."
+  },
+  "location": {
+    "heading": "Hidden in the palms, minutes from the beach",
+    "text": "The villa sits on a quiet hillside among coconut and cinnamon plantations, close to Weligama town and well away from its crowds.",
+    "photo": "/uploads/entire-aerial.webp",
+    "distances": [
+      {
+        "place": "The lake",
+        "distance": "From the garden"
+      },
+      {
+        "place": "Weligama Beach",
+        "distance": "5–7 minute drive"
+      },
+      {
+        "place": "Kai Beach Club",
+        "distance": "4 km"
+      },
+      {
+        "place": "Secret Pearl Bar",
+        "distance": "6 km"
+      }
+    ]
+  }
+}

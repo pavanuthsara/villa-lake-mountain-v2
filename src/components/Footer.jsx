@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import LogoMark from "./ui/LogoMark";
-import { channels, EMAIL, sections, SITE_NAME } from "../data/site";
+import { ADDRESS, channels, EMAIL, sections, SITE_NAME } from "../data/site";
 import { villas } from "../data/villas";
 
 const columns = [
@@ -14,11 +14,11 @@ const columns = [
   },
   {
     title: "Also listed on",
-    links: [channels.airbnb, channels.booking],
+    links: [channels.airbnb, channels.booking].filter(({ url }) => url),
   },
   {
     title: "Follow and message",
-    links: [channels.whatsapp, channels.telegram, channels.instagram, channels.facebook],
+    links: [channels.whatsapp, channels.telegram, channels.instagram, channels.facebook].filter(({ url }) => url),
   },
 ];
 
@@ -43,10 +43,9 @@ const Footer = () => (
             {SITE_NAME} by Artios
           </p>
           <address className="mt-6 not-italic leading-relaxed text-foam">
-            Weligama, Southern Province
-            <br />
-            Sri Lanka
-            <br />
+            {ADDRESS.map((line, index) => (
+              <span key={index} className="block">{line}</span>
+            ))}
             <a href={`mailto:${EMAIL}`} className="link link-underlined mt-3 inline-block text-white">{EMAIL}</a>
           </address>
         </div>

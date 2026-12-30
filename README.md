@@ -7,10 +7,10 @@ Design file (Figma) - https://www.figma.com/design/Ductl4dn4dSqI0TbOJen35/Villa-
 3.  `npm run dev` to start the project
 
 ### Where things live
-- **Villa content** (names, guest limits, details, amenities, photos): `src/data/villas.js`. All three villa pages share `src/pages/villaPages/VillaPage.jsx`.
-- **Reviews, services, contact links**: the other files in `src/data`.
+- **Words and photos**: `src/content` and `public/uploads`. The owner edits these at `/admin`. See [editor setup](docs/editor-setup.md) and the [owner guide](docs/owner-guide.md).
+- **Villa pages**: all three share `src/pages/villaPages/VillaPage.jsx`, with data from `src/data/villas.js`.
 - **Design tokens** (colours, type, spacing, radius, shadows): `tailwind.config.js`. Buttons, links and form fields: `src/index.css`.
-- **Photos**: originals stay in `src/assets`. To add one, list it in `scripts/optimize_images.py`, run `python scripts/optimize_images.py` (needs `pip install pillow`), then use `<Photo name="..." />`.
+- **Photos**: add the file to `public/uploads`, then use `<Photo src="/uploads/name.webp" />`. The build makes the smaller copies.
 
 ### Branch naming convention
 Use following naming convention when creating branches

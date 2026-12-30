@@ -13,9 +13,11 @@ function SiteUnderMaintainance() {
       <a href={channels.whatsapp.url} target="_blank" rel="noopener noreferrer" className="btn btn-light">
         Message on WhatsApp
       </a>
-      <a href={channels.telegram.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost-light">
-        Message on Telegram
-      </a>
+      {channels.telegram.url && (
+        <a href={channels.telegram.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost-light">
+          Message on Telegram
+        </a>
+      )}
     </MessageScreen>
   );
 }

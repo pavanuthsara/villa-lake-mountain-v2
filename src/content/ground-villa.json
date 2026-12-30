@@ -1,0 +1,83 @@
+{
+  "name": "Ground Villa",
+  "tagline": "Lake view, private kitchen and a peaceful garden",
+  "photos": [
+    "/uploads/ground-bedroom.webp",
+    "/uploads/ground-bedroom-windows.webp",
+    "/uploads/ground-single.webp",
+    "/uploads/ground-swing.webp",
+    "/uploads/ground-dining.webp",
+    "/uploads/ground-dining-kitchen.webp",
+    "/uploads/ground-living.webp",
+    "/uploads/ground-courtyard.webp",
+    "/uploads/ground-outdoor-shower.webp",
+    "/uploads/ground-verandah.webp",
+    "/uploads/ground-kitchen.webp",
+    "/uploads/ground-bathroom.webp"
+  ],
+  "maxGuests": 3,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "outside": "Garden and lake access",
+  "description": "Make some memories at this unique, family-friendly lakeside retreat in Weligama. Enjoy a peaceful stay at our fully furnished Lake Mountain Villa, featuring stunning lake views and a private ground-floor entrance.\n\nIdeal for families, couples, or long stays, the villa offers complete privacy with 2 comfortable bedrooms (one double, one single), 1 shared bathroom, a cozy living area with a sofa, dining space, sun beds overlooking the water, a BBQ setup, and private parking.",
+  "details": [
+    {
+      "title": "Your private lakeside retreat",
+      "items": [
+        "Ground-floor villa with a private entrance for complete privacy",
+        "Sun beds and outdoor seating overlooking the lake",
+        "Private parking on the premises"
+      ]
+    },
+    {
+      "title": "Bedrooms and living space",
+      "items": [
+        "2 bedrooms (1 double bed, 1 single bed) with 1 shared common bathroom",
+        "Cozy living area with a sofa, AC, ceiling fans, and hot water",
+        "Fast Wi-Fi with a dedicated desk space"
+      ]
+    },
+    {
+      "title": "Kitchen, dining and BBQ",
+      "items": [
+        "Fully equipped private kitchen with cooking basics and refrigerator",
+        "Dedicated indoor dining area for relaxed meals",
+        "Private outdoor BBQ setup"
+      ]
+    }
+  ],
+  "amenities": [
+    "Air conditioning",
+    "Wi-Fi",
+    "Washing machine",
+    "Refrigerator",
+    "Lake access",
+    "Private entrance",
+    "Private garden",
+    "Mosquito nets",
+    "Hot water",
+    "Patio",
+    "Desk space",
+    "Ceiling fan",
+    "Dining table",
+    "Essentials",
+    "Dishes and silverware",
+    "Bed linens",
+    "Private backyard",
+    "Cooking basics",
+    "Hammock",
+    "Kitchen",
+    "BBQ grill",
+    "Free parking on premises",
+    "Long-term stays allowed"
+  ],
+  "notes": [
+    "Housekeeping is provided daily.",
+    "Linen and towel changes are included every two days (daily changes available upon request for an additional charge).",
+    "While there is no 24-hour caretaker on the property, our team is always available to assist you whenever required."
+  ],
+  "card": {
+    "photo": "/uploads/ground-verandah.webp",
+    "text": "The garden floor. Step off the verandah onto the lawn and walk down to the water. Quiet mornings for couples and small families."
+  }
+}

@@ -2,12 +2,12 @@ import { useState } from "react";
 import { getPhoto } from "../../lib/photos";
 
 /**
- * Responsive photo by name. Holds its space in the photo's own average colour
+ * Responsive photo from public/uploads. Holds its space in the photo's own average colour
  * and fades the image in once it has loaded.
  */
-const Photo = ({ name, alt, sizes = "100vw", className = "", imgClassName = "", eager = false, onLoad }) => {
+const Photo = ({ src: file, alt, sizes = "100vw", className = "", imgClassName = "", eager = false, onLoad }) => {
   const [loaded, setLoaded] = useState(false);
-  const { src, srcSet, width, height, color } = getPhoto(name);
+  const { src, srcSet, width, height, color } = getPhoto(file);
 
   const handleLoad = () => {
     if (loaded) return;

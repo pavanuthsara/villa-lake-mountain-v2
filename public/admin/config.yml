@@ -1,0 +1,227 @@
+# Settings for the owner's editing screen at /admin. See docs/editor-setup.md.
+backend:
+  name: turbo-github
+  turbo_site_id: REPLACE_WITH_TURBO_SITE_ID
+  branch: main
+  commit_messages:
+    create: "Add {{collection}}: {{slug}}"
+    update: "Update {{collection}}: {{slug}}"
+    delete: "Delete {{collection}}: {{slug}}"
+    uploadMedia: "Upload photo {{path}}"
+    deleteMedia: "Delete photo {{path}}"
+
+# On localhost, edits go to the files on this computer. Needs `npx decap-server`.
+local_backend: true
+
+media_folder: public/uploads
+public_folder: /uploads
+
+editor:
+  preview: false
+
+collections:
+  - name: home
+    label: Home page
+    description: The words and photos on the home page
+    files:
+      - name: home
+        label: Main sections
+        file: src/content/home.json
+        fields:
+          - label: Top of the page
+            name: hero
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Big heading, name: heading, widget: string }
+              - { label: Text under the heading, name: text, widget: text }
+              - &photos
+                label: Photos
+                name: photos
+                widget: image
+                hint: Drag a photo to change the order. Use "Add more images" to add one.
+                choose_url: false
+                media_library: { config: { multiple: true } }
+          - label: Welcome section
+            name: intro
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: heading, widget: text }
+              - { label: Text, name: text, widget: text }
+              - { label: Large photo, name: mainPhoto, widget: image, choose_url: false }
+              - { label: Left photo, name: leftPhoto, widget: image, choose_url: false }
+              - { label: Middle photo, name: middlePhoto, widget: image, choose_url: false }
+              - { label: Right photo, name: rightPhoto, widget: image, choose_url: false }
+          - label: Villas section
+            name: villas
+            widget: object
+            collapsed: true
+            hint: To change the villa cards, open the page of that villa.
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text, name: text, widget: text }
+          - label: Location section
+            name: location
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Photo, name: photo, widget: image, choose_url: false }
+              - label: Distances
+                name: distances
+                label_singular: distance
+                widget: list
+                summary: "{{fields.place}}: {{fields.distance}}"
+                fields:
+                  - { label: Place, name: place, widget: string }
+                  - { label: Distance, name: distance, widget: string }
+
+      - name: services
+        label: Services
+        file: src/content/services.json
+        fields:
+          - { label: Heading, name: heading, widget: string }
+          - { label: Text, name: text, widget: text }
+          - label: Services
+            name: services
+            label_singular: service
+            widget: list
+            hint: Drag a service to change the order.
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - label: Icon
+                name: icon
+                widget: select
+                default: star
+                # The names match src/data/services.js
+                options:
+                  - { label: Bicycle, value: bicycle }
+                  - { label: Boat, value: boat }
+                  - { label: Car, value: car }
+                  - { label: Compass, value: compass }
+                  - { label: Cooking, value: cooking }
+                  - { label: Flower, value: flower }
+                  - { label: Leaf, value: leaf }
+                  - { label: Plant, value: plant }
+                  - { label: Sound, value: sound }
+                  - { label: Star, value: star }
+                  - { label: Water, value: water }
+
+      - name: reviews
+        label: Guest reviews
+        file: src/content/reviews.json
+        fields:
+          - { label: Heading, name: heading, widget: string }
+          - { label: Google rating, name: score, widget: string, hint: "For example: 4.8" }
+          - { label: Number of Google reviews, name: count, widget: number, value_type: int, min: 1 }
+          - label: Reviews
+            name: reviews
+            label_singular: review
+            widget: list
+            hint: Drag a review to change the order.
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Guest name, name: name, widget: string }
+              - { label: Stars, name: rating, widget: number, value_type: int, min: 1, max: 5, default: 5 }
+              - { label: When, name: timeAgo, widget: string, hint: "For example: 2 months ago" }
+              - { label: Review, name: text, widget: text }
+
+  - name: villas
+    label: Villa pages
+    description: The page and home page card of each villa
+    files:
+      - name: upper
+        label: Upper Villa
+        file: src/content/upper-villa.json
+        fields: &villa
+          - { label: Villa name, name: name, widget: string }
+          - { label: Line under the name, name: tagline, widget: string }
+          - <<: *photos
+            hint: The first five photos show on the page. The rest open in the gallery. Drag a photo to change the order.
+          - { label: Most guests allowed, name: maxGuests, widget: number, value_type: int, min: 1, max: 50, hint: The booking form uses this number too. }
+          - { label: Bedrooms, name: bedrooms, widget: number, value_type: int, min: 1 }
+          - { label: Bathrooms, name: bathrooms, widget: number, value_type: int, min: 1 }
+          - { label: Outside, name: outside, widget: string, hint: "For example: 3 private balconies" }
+          - { label: Description, name: description, widget: text, hint: Leave an empty line to start a new paragraph. }
+          - label: Details
+            name: details
+            label_singular: detail
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - label: Points
+                name: items
+                label_singular: point
+                widget: list
+                collapsed: false
+                field: { label: Point, name: item, widget: string }
+          - label: Amenities
+            name: amenities
+            label_singular: amenity
+            widget: list
+            hint: The website sorts these into groups. New ones show under "Practical".
+            field: { label: Amenity, name: amenity, widget: string }
+          - label: Good to know
+            name: notes
+            label_singular: note
+            widget: list
+            field: { label: Note, name: note, widget: text }
+          - label: Card on the home page
+            name: card
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Photo, name: photo, widget: image, choose_url: false }
+              - { label: Text, name: text, widget: text }
+      - name: ground
+        label: Ground Villa
+        file: src/content/ground-villa.json
+        fields: *villa
+      - name: entire
+        label: Entire Villa
+        file: src/content/entire-villa.json
+        fields: *villa
+
+  - name: more
+    label: Contact and captions
+    description: Phone number, email, links and photo captions
+    files:
+      - name: contact
+        label: Contact details and links
+        file: src/content/contact.json
+        fields:
+          - label: WhatsApp number
+            name: whatsapp
+            widget: string
+            hint: "Bookings go to this number. Start with the country code, for example: +94 77 123 4567"
+            pattern: ['^\+?[1-9][0-9 ()-]{7,20}$', Enter a phone number that starts with the country code]
+          - { label: Email, name: email, widget: string, pattern: ['^\S+@\S+\.\S+$', Enter an email address] }
+          - label: Address lines
+            name: address
+            label_singular: address line
+            widget: list
+            collapsed: false
+            field: { label: Line, name: line, widget: string }
+          - { label: Telegram link, name: telegram, widget: string, required: false, pattern: &link ['^https://', Start the link with https://] }
+          - { label: Instagram link, name: instagram, widget: string, required: false, pattern: *link }
+          - { label: Facebook link, name: facebook, widget: string, required: false, pattern: *link }
+          - { label: Airbnb link, name: airbnb, widget: string, required: false, pattern: *link }
+          - { label: Booking.com link, name: booking, widget: string, required: false, pattern: *link }
+      - name: captions
+        label: Photo captions
+        file: src/content/photo-captions.json
+        fields:
+          - label: Captions
+            name: captions
+            label_singular: caption
+            widget: list
+            hint: The caption shows under the photo in the gallery. A photo without a caption shows the villa name.
+            summary: "{{fields.caption}}"
+            fields:
+              - { label: Caption, name: caption, widget: string }
+              - { label: Photo, name: photo, widget: image, choose_url: false }

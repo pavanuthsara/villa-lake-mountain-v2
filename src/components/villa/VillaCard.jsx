@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import Photo from "../ui/Photo";
+import { captionFor } from "../../lib/photos";
 
 const FactLine = ({ facts }) => (
   <p className="mt-2 text-[0.9375rem] font-medium">
@@ -18,8 +19,8 @@ const VillaCard = ({ villa, wide = false, brief = false }) => (
     }`}
   >
     <Photo
-      name={villa.card.photo}
-      alt={villa.card.alt}
+      src={villa.card.photo}
+      alt={captionFor(villa.card.photo, villa.name)}
       sizes={wide ? "(min-width: 1024px) 55vw, 90vw" : "(min-width: 768px) 45vw, 90vw"}
       className={wide ? "aspect-[3/2] lg:aspect-auto lg:min-h-[28rem]" : "aspect-[3/2] rounded-photo"}
       imgClassName="group-hover:scale-[1.03]"
@@ -29,7 +30,7 @@ const VillaCard = ({ villa, wide = false, brief = false }) => (
       <FactLine facts={villa.facts} />
       {!brief && (
         <p className={`mt-3 max-w-[52ch] leading-relaxed ${wide ? "text-foam" : "text-muted"}`}>
-          {villa.card.summary}
+          {villa.card.text}
         </p>
       )}
       <span className={`mt-5 inline-flex items-center gap-2 font-semibold ${wide ? "" : "text-roof"}`}>

@@ -6,6 +6,7 @@ import VillaCard from "../../components/villa/VillaCard";
 import VillaGallery from "../../components/villa/VillaGallery";
 import { groupAmenities } from "../../data/amenities";
 import { villas } from "../../data/villas";
+import { captionFor } from "../../lib/photos";
 import { useDocumentTitle } from "../../lib/useDocumentTitle";
 
 const FORM_ID = "book";
@@ -19,6 +20,7 @@ const Block = ({ title, children }) => (
 
 const VillaPage = ({ villa }) => {
   useDocumentTitle(villa.name);
+  const photos = villa.photos.map((src) => ({ src, alt: captionFor(src, villa.name) }));
   const others = villas.filter((other) => other.slug !== villa.slug);
 
   return (
@@ -30,7 +32,7 @@ const VillaPage = ({ villa }) => {
             <h1 className="text-title">{villa.name}</h1>
             <p className="mt-3 text-lead text-muted">{villa.tagline}</p>
           </div>
-          <VillaGallery photos={villa.photos} />
+          <VillaGallery photos={photos} />
 
           <div className="mt-12 grid gap-x-16 gap-y-12 lg:mt-16 lg:grid-cols-[1fr_23rem] xl:gap-x-24">
             <div className="lg:col-start-1 lg:row-start-1">
@@ -43,8 +45,8 @@ const VillaPage = ({ villa }) => {
                 ))}
               </dl>
               <div className="mt-10 max-w-[65ch] space-y-5 text-lead">
-                {villa.descriptions.map((text) => (
-                  <p key={text}>{text}</p>
+                {villa.descriptions.map((text, index) => (
+                  <p key={index}>{text}</p>
                 ))}
               </div>
             </div>
@@ -59,12 +61,12 @@ const VillaPage = ({ villa }) => {
             <div className="lg:col-start-1 lg:row-start-2">
               <Block title="The details">
                 <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2">
-                  {villa.details.map(({ title, items }) => (
-                    <div key={title}>
+                  {villa.details.map(({ title, items }, index) => (
+                    <div key={index}>
                       <h3 className="text-subheading">{title}</h3>
                       <ul className="mt-3 space-y-2.5 leading-relaxed text-muted">
-                        {items.map((item) => (
-                          <li key={item}>{item}</li>
+                        {items.map((item, itemIndex) => (
+                          <li key={itemIndex}>{item}</li>
                         ))}
                       </ul>
                     </div>
@@ -77,8 +79,8 @@ const VillaPage = ({ villa }) => {
                     <div key={title}>
                       <h3 className="text-subheading">{title}</h3>
                       <ul className="mt-4 space-y-3 text-muted">
-                        {items.map(({ name, icon: Icon }) => (
-                          <li key={name} className="flex items-center gap-3">
+                        {items.map(({ name, icon: Icon }, index) => (
+                          <li key={index} className="flex items-center gap-3">
                             <Icon aria-hidden="true" strokeWidth={1.5} className="h-5 w-5 shrink-0 text-roof" />
                             {name}
                           </li>
@@ -90,8 +92,8 @@ const VillaPage = ({ villa }) => {
               </Block>
               <Block title="Good to know">
                 <ul className="max-w-[65ch] space-y-3 leading-relaxed text-muted">
-                  {villa.notes.map((note) => (
-                    <li key={note}>{note}</li>
+                  {villa.notes.map((note, index) => (
+                    <li key={index}>{note}</li>
                   ))}
                 </ul>
               </Block>

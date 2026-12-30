@@ -1,7 +1,9 @@
 import { ArrowLeft, ArrowRight, Star } from "lucide-react";
-import { rating, reviews } from "../data/reviews";
+import content from "../content/reviews.json";
 import { GOOGLE_REVIEWS_URL } from "../data/site";
 import { useSnapScroller } from "../lib/useSnapScroller";
+
+const { heading, score, count: reviewCount, reviews } = content;
 
 const Stars = ({ count }) => (
   <span role="img" aria-label={`${count} out of 5 stars`} className="flex gap-0.5 text-teak">
@@ -19,9 +21,9 @@ const ReviewsSection = () => {
       <div className="container-page">
         <div className="flex flex-wrap items-end justify-between gap-8">
           <div>
-            <h2 className="text-title">What guests say</h2>
+            <h2 className="text-title">{heading}</h2>
             <p className="mt-5 text-lead text-muted">
-              <strong className="font-semibold text-ink">{rating.score} out of 5</strong> from {rating.count}{" "}
+              <strong className="font-semibold text-ink">{score} out of 5</strong> from {reviewCount}{" "}
               reviews.{" "}
               <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="link link-underlined font-semibold text-roof">
                 Read them on Google
@@ -44,8 +46,8 @@ const ReviewsSection = () => {
           aria-label="Guest reviews"
           className="bleed-track no-scrollbar relative mt-12 flex snap-x snap-mandatory gap-10 overflow-x-auto lg:gap-16"
         >
-          {reviews.map((review) => (
-            <li key={review.id} className="w-[84%] shrink-0 snap-start sm:w-[26rem] lg:w-[30rem]">
+          {reviews.map((review, reviewIndex) => (
+            <li key={reviewIndex} className="w-[84%] shrink-0 snap-start sm:w-[26rem] lg:w-[30rem]">
               <figure className="flex h-full flex-col border-t-2 border-ink pt-6">
                 <Stars count={review.rating} />
                 <blockquote className="mt-5 grow text-lg leading-relaxed">

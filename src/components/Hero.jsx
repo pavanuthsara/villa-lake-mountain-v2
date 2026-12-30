@@ -3,8 +3,9 @@ import { Link } from "react-router-dom";
 import { Pause, Play } from "lucide-react";
 import Photo from "./ui/Photo";
 import BookingForm from "./ui/BookingForm";
+import home from "../content/home.json";
 
-const slides = ["hero-balcony", "hero-terrace", "hero-lakeside", "hero-bedroom"];
+const { heading, text, photos: slides } = home.hero;
 const SLIDE_MS = 6000;
 
 const Hero = () => {
@@ -25,12 +26,12 @@ const Hero = () => {
       <div className="on-dark relative flex min-h-[min(100svh,56rem)] flex-col justify-end overflow-hidden bg-lagoon text-white">
         <div aria-hidden="true" className="absolute inset-0">
           {slides.map(
-            (name, index) =>
+            (photo, index) =>
               // The other slides wait, so they never compete with the first paint
               (index === 0 || firstLoaded) && (
                 <Photo
-                  key={name}
-                  name={name}
+                  key={index}
+                  src={photo}
                   alt=""
                   eager={index === 0}
                   onLoad={index === 0 ? () => setFirstLoaded(true) : undefined}
@@ -42,12 +43,11 @@ const Hero = () => {
         </div>
 
         <div className="container-page relative pb-28 pt-32 lg:pb-32">
-          <h1 className="rise max-w-[13ch] text-display">Your private lakeside retreat in Weligama</h1>
+          <h1 className="rise max-w-[13ch] text-display">{heading}</h1>
           <div className="mt-7 flex flex-wrap items-end justify-between gap-x-12 gap-y-8">
             <div className="rise" style={{ "--delay": "120ms" }}>
               <p className="max-w-[46ch] text-lead text-white/90">
-                A home away from home among the palms, with the lake at the end of the garden. Take one
-                floor, or the whole house.
+                {text}
               </p>
               <Link to="/#villas" className="btn btn-light mt-7">See the villas</Link>
             </div>
@@ -65,9 +65,9 @@ const Hero = () => {
                   <Play aria-hidden="true" className="h-4 w-4" />
                 )}
               </button>
-              {slides.map((name, index) => (
+              {slides.map((_, index) => (
                 <button
-                  key={name}
+                  key={index}
                   type="button"
                   onClick={() => setCurrent(index)}
                   aria-label={`Show photo ${index + 1} of ${slides.length}`}
